@@ -1,0 +1,115 @@
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+*.env
+.env.*
+creds.txt
+credentials*
+*secret*
+*token*
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+.pytest_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv.bak/
+
+# IDE & Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.sublime-project
+*.sublime-workspace
+.project
+.pydevproject
+.settings/
+
+# OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs & State
+*.log
+logs/
+*.jsonl
+*_audit.jsonl
+.process_state.json
+
+# Excel & Data Files
+*.xlsx
+*.xls
+*.csv
+*.json
+.cache/
+
+# Large Files & Archives
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated Files
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Project-specific
+/Users/teq-admin/Downloads/
+temp/
+tmp/
